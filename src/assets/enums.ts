@@ -485,9 +485,9 @@ const mountType = [
   'Integrated',
 ];
 
-const weaponType = ['Rifle', 'Cannon', 'Launcher', 'CQB', 'Nexus', 'Melee', 'Special', '???'];
+const weaponType = ['Rifle', 'Cannon', 'Launcher', 'CQB', 'Nexus', 'Melee', 'Special', 'Spool Weapon', '???'];
 
-const weaponSize = ['Auxiliary', 'Main', 'Heavy', 'Superheavy'];
+const weaponSize = ['Auxiliary', 'Main', 'Heavy', 'Superheavy', 'Ship-class'];
 
 const rangeType = [
   'Range',

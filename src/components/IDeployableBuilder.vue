@@ -152,13 +152,13 @@
               <v-col>
                 <v-select v-if="type != 'Mine'"
                   label="Size"
-                  :items="[0.5, 1, 2, 3, 4]"
+                  :items="[0.5, 1, 2, 3, 4, 5]"
                   hide-details
                   v-model="size"
                 />
                 <v-select v-if="type == 'Mine'"
                   label="Size (ignored when Mine)"
-                  :items="[0.5, 1, 2, 3, 4]"
+                  :items="[0.5, 1, 2, 3, 4, 5]"
                   hide-details
                   v-model="size"
                 />

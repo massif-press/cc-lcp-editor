@@ -257,7 +257,7 @@
           <v-col cols="2" class="ml-auto">
             <v-select
               v-model="stats.size"
-              :items="[0.5, 1, 2, 3, 4]"
+              :items="[0.5, 1, 2, 3, 4, 5]"
               label="Size"
               density="compact"
               hide-details

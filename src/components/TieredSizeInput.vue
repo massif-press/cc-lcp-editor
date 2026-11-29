@@ -69,7 +69,7 @@ export default {
     },
   },
   data: () => ({
-    sizes: [0.5, 1, 2, 3, 4],
+    sizes: [0.5, 1, 2, 3, 4, 5],
   }),
   methods: {
     setTier(evt: string, tier: number) {
