@@ -481,6 +481,8 @@ export default {
       const filename = `${this.lcp.lcp_manifest.name
         .toLowerCase()
         .replaceAll(' ', '-')}_${this.lcp.lcp_manifest.version}.lcp`;
+      this.lcp.lcp_manifest.exported = new Date().toISOString();
+      this.lcp.lcp_manifest.v3 = true;
       this.prepWeapons();
       this.prepBackgrounds();
       this.prepDependencies();
